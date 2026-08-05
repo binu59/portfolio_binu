@@ -37,6 +37,20 @@ type Certification = {
 
 const skillCategories: SkillCategory[] = [
   {
+    title: 'AI/GenAI',
+    items: [
+      { label: 'LangChain', iconUrl: 'https://registry.npmmirror.com/@lobehub/icons-static-png/latest/files/light/langchain-color.png' },
+      { label: 'LangGraph', iconUrl: 'https://registry.npmmirror.com/@lobehub/icons-static-png/latest/files/light/langgraph-color.png' },
+      { label: 'LlamaIndex', iconUrl: 'https://registry.npmmirror.com/@lobehub/icons-static-png/latest/files/light/llamaindex-color.png' },
+      { label: 'ChromaDB', iconUrl: 'https://www.google.com/s2/favicons?domain=trychroma.com&sz=128' },
+      { label: 'Hugging Face', iconUrl: 'https://registry.npmmirror.com/@lobehub/icons-static-png/latest/files/light/huggingface-color.png' },
+      { label: 'Grok', iconUrl: 'https://www.google.com/s2/favicons?domain=x.ai&sz=128' },
+      { label: 'PyTorch', iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg' },
+      { label: 'TensorFlow', iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg' },
+      { label: 'OpenCV', iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg' },
+    ],
+  },
+  {
     title: 'Data Science Tools',
     items: [
       { label: 'ML / Python', iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg' },
@@ -180,13 +194,13 @@ const projects: Project[] = [
       
     ],
     github: 'https://github.com/binu59/Music-genre-classifier.git',
-    image: 'https://unsplash.com/photos/neon-pink-and-purple-light-particles-9XngoIpxcEo',
+    image: 'https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=1200&q=80',
   },
 
   {
     title: 'Finsight-Agent',
     description:
-      'LSTM-based music genre classifier (80.9% accuracy, 5 genres) with MFCC feature extraction and a Streamlit demo..',
+      ' A multi-tool LangChain ReAct agent that autonomously combines live web search, real-time financial data, and annual report PDF retrieval to generate structured investment briefs with a multi-turn Streamlit chat interface',
     techStack: [
       'Python',
       'LangChain',
@@ -198,7 +212,7 @@ const projects: Project[] = [
       
     ],
     github: 'https://github.com/binu59/finsight-agent.git',
-    image: 'https://unsplash.com/photos/turned-on-monitoring-screen-qwtCeJ5cLYs',
+    image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80',
   },
 
   {
@@ -218,7 +232,7 @@ const projects: Project[] = [
       
     ],
     github: 'https://github.com/binu59/job-scraping.git',
-    image: 'https://unsplash.com/photos/a-computer-circuit-board-with-a-brain-on-it-_0iV9LmPDn0',
+    image: 'https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=1200&q=80',
   },
 
 ]
