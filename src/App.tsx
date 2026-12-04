@@ -234,6 +234,62 @@ const projects: Project[] = [
     github: 'https://github.com/binu59/job-scraping.git',
     image: 'https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=1200&q=80',
   },
+  {
+    title: 'ClaimFlow: Agentic AI Motor Insurance Claims Processing and Policy Support System',
+    description:
+      'An agentic motor insurance assistant for guided claim submission, policy-grounded answers, hybrid fraud triage, and officer-ready summaries, with final decisions left to human reviewers.',
+    techStack: [
+      'Python',
+      'LangGraph',
+      'FastAPI',
+      'React',
+      'TypeScript',
+      'Supabase',
+      'OpenAI API',
+      'scikit-learn',
+      'REST APIs',
+    ],
+    github: 'https://github.com/ChethakaLiyanage/Mutli_Agentic_System.git',
+    image: 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1200&q=80',
+  },
+  {
+    title: 'ReserveIQ: Hotel Booking Cancellation Prediction System',
+    description:
+      'A hotel booking cancellation risk predictor trained on 119,390 reservations. After comparing four models, a tuned Random Forest achieved 88.77% test accuracy to help teams plan revenue, room availability, and operations.',
+    techStack: [
+      'Python',
+      'Logistic Regression',
+      'Decision Tree',
+      'Random Forest',
+      'XGBoost',
+      'React',
+      'FastAPI',
+    ],
+    github: 'https://github.com/Adii-o9/FDM-Mini-Project.git',
+    image: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1200&q=80',
+  },
+  {
+    title: 'Invoice Parser',
+    description:
+      'An end-to-end pipeline that extracts invoice data from PDFs and photos using OCR and LLMs, validates key fields and totals, and routes uncertain invoices to human review in a Streamlit dashboard.',
+    techStack: [
+      'Python',
+      'FastAPI',
+      'Pydantic',
+      'SQLAlchemy',
+      'SQLite',
+      'OpenCV',
+      'Tesseract OCR',
+      'pdfplumber',
+      'PyMuPDF',
+      'LLM APIs',
+      'Streamlit',
+      'Pandas',
+      'pytest',
+    ],
+    github: 'https://github.com/binu59/invoice-parser.git',
+    image: 'https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&q=80',
+  },
 
 ]
 
