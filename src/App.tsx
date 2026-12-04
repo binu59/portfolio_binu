@@ -29,7 +29,7 @@ type Certification = {
   org: string
   date: string
   badge: string
-  image: string
+  image?: string
   imageAlt?: string
   focus?: string
   verifyUrl?: string
@@ -307,6 +307,24 @@ const experiences: Experience[] = [
 
 const certifications: Certification[] = [
   {
+    name: 'MongoDB Node.js',
+    org: 'MongoDB',
+    date: 'May 2026',
+    badge: 'MDB',
+    image: '/mongodb-nodejs-certificate.png',
+    imageAlt: 'MongoDB Node.js Developer Path certificate',
+    verifyUrl: 'https://learn.mongodb.com/c/aKFQQoHdRB-qQtZGn5D_Ow',
+  },
+  {
+    name: 'AWS AI Practitioner Challenge',
+    org: 'Udacity',
+    date: 'May 2026',
+    badge: 'AWS',
+    image: '/aws-ai-practitioner-certificate.png',
+    imageAlt: 'AWS AI Practitioner Challenge certificate from Udacity',
+    verifyUrl: 'https://www.udacity.com/certificate/e/d9614a02-291b-11f1-9c9c-fbdddab9b405',
+  },
+  {
     name: 'AI/ML Stage 1',
     org: 'SLIIT',
     date: '2025',
@@ -470,7 +488,7 @@ const CertificationCard = ({ certification }: { certification: Certification }) 
   <article className="group flex flex-col gap-4 overflow-hidden rounded-3xl border border-border/70 bg-gradient-to-br from-slate-900/90 via-slate-900/80 to-black/70 p-[2px] shadow-lg shadow-primary/10 transition duration-300 hover:-translate-y-1 hover:border-primary/60 hover:shadow-primary/25">
     <div className="flex h-full flex-col gap-4 rounded-[22px] bg-base/90 p-5">
       <div className="relative overflow-hidden rounded-2xl border border-border/60 bg-white/5">
-        {certification.image.toLowerCase().endsWith('.pdf') ? (
+        {certification.image ? certification.image.toLowerCase().endsWith('.pdf') ? (
           <object
             data={certification.image}
             type="application/pdf"
@@ -485,11 +503,17 @@ const CertificationCard = ({ certification }: { certification: Certification }) 
           <img
             src={certification.image}
             alt={certification.imageAlt ?? certification.name}
-            className="h-36 w-full object-cover transition duration-300 group-hover:scale-105"
+            className="h-36 w-full bg-white object-contain transition duration-300 group-hover:scale-105"
             loading="lazy"
           />
+        ) : (
+          <div className="flex h-36 items-center justify-center bg-gradient-to-br from-slate-800 via-slate-900 to-orange-950">
+            <span className="text-sm font-semibold text-white/80">Certificate preview unavailable</span>
+          </div>
         )}
-        <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/15 to-transparent" aria-hidden />
+        {certification.image ? (
+          <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/15 to-transparent" aria-hidden />
+        ) : null}
         <div className="absolute top-3 left-3 flex items-center gap-2">
           <div className="flex h-10 w-10 items-center justify-center rounded-2xl bg-gradient-to-br from-primary/80 via-cyan-400/80 to-secondary/80 text-sm font-bold text-black shadow-lg shadow-primary/20 ring-1 ring-white/20">
             {certification.badge}
